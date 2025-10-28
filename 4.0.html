@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Blood Donation Awareness 💖</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: "Poppins", sans-serif;
+      background: linear-gradient(135deg, #ffd6e7, #ffe4f2, #fff0f5);
+      background-size: 400% 400%;
+      animation: shimmer 10s ease infinite;
+      color: #4a0033;
+    }
+
+    @keyframes shimmer {
+      0% { background-position: 0% 50%; }
+      50% { background-position: 100% 50%; }
+      100% { background-position: 0% 50%; }
+    }
+
+    header {
+      background: #ff6699;
+      color: white;
+      text-align: center;
+      padding: 1.5rem 0;
+      text-shadow: 1px 1px #ffb6c1;
+      box-shadow: 0 4px 15px rgba(255, 182, 193, 0.6);
+    }
+
+    nav {
+      background: #ff80aa;
+      text-align: center;
+      padding: 0.5rem 0;
+    }
+
+    nav a {
+      color: white;
+      margin: 0 15px;
+      text-decoration: none;
+      font-weight: bold;
+    }
+
+    nav a:hover {
+      text-decoration: underline;
+    }
+
+    section {
+      padding: 2rem;
+      max-width: 900px;
+      margin: auto;
+      text-align: center;
+      background: rgba(255, 255, 255, 0.6);
+      border-radius: 20px;
+      margin-top: 30px;
+      box-shadow: 0 0 20px rgba(255, 182, 193, 0.5);
+    }
+
+    h2 {
+      color: #d63384;
+    }
+
+    .btn {
+      background: #ff4d88;
+      color: white;
+      padding: 10px 20px;
+      border: none;
+      border-radius: 25px;
+      cursor: pointer;
+      font-size: 1rem;
+      transition: 0.3s;
+    }
+
+    .btn:hover {
+      background: #ff3385;
+    }
+
+    footer {
+      background: #ff6699;
+      color: white;
+      text-align: center;
+      padding: 1rem 0;
+      margin-top: 30px;
+      box-shadow: 0 -4px 15px rgba(255, 182, 193, 0.6);
+    }
+
+    .hero {
+      text-align: center;
+      padding: 3rem 1rem;
+    }
+
+    .hero h1 {
+      font-size: 2.5rem;
+      color: #d63384;
+    }
+
+    .quote {
+      font-style: italic;
+      font-size: 1.2rem;
+      color: #a50044;
+      margin: 10px 0;
+    }
+
+    .glitter {
+      position: fixed;
+      width: 100%;
+      height: 100%;
+      background-image: url('https://i.ibb.co/QJ2N0HD/glitter-bg.gif');
+      background-size: cover;
+      opacity: 0.25;
+      top: 0;
+      left: 0;
+      z-index: -1;
+    }
+
+    form input, form select {
+      padding: 10px;
+      margin: 10px;
+      border: 1px solid #ff99cc;
+      border-radius: 10px;
+      width: 80%;
+      max-width: 300px;
+    }
+
+    ul {
+      text-align: left;
+      display: inline-block;
+    }
+
+    .game {
+      margin-top: 30px;
+      background: rgba(255, 255, 255, 0.8);
+      border-radius: 20px;
+      padding: 20px;
+    }
+
+    .game h3 {
+      color: #c2185b;
+    }
+
+    #result {
+      font-weight: bold;
+      margin-top: 15px;
+    }
+  </style>
+</head>
+<body>
+  <div class="glitter"></div>
+
+  <header>
+    <h1>🩸 Blood Donation Awareness 💕</h1>
+    <p class="quote">“Kindness runs in your veins — let it flow to save another life.”</p>
+  </header>
+
+  <nav>
+    <a href="#about">About</a>
+    <a href="#why">Why Donate?</a>
+    <a href="#register">Register</a>
+    <a href="#game">Blood Type Game</a>
+  </nav>
+
+  <section class="hero">
+    <h1>Be a Hero, Donate Blood ❤️</h1>
+    <p>Even a single drop can make a world of difference. Join hands, save hearts.</p>
+    <button class="btn">Register Now</button>
+  </section>
+
+  <section id="about">
+    <h2>About Us</h2>
+    <p>We are a volunteer community dedicated to connecting blood donors with hospitals and patients in need.  
+    Our mission: to make sure no one ever loses their life due to lack of blood.</p>
+    <p class="quote">“Real heroes don’t wear capes — they roll up their sleeves.”</p>
+  </section>
+
+  <section id="why">
+    <h2>Why Donate Blood?</h2>
+    <ul>
+      <li>❤️ One donation can save up to 3 lives.</li>
+      <li>💪 Regular donors help maintain emergency blood supplies.</li>
+      <li>🌸 Giving blood improves your health and brings inner peace.</li>
+    </ul>
+    <p class="quote">“Your heart beats stronger when it beats for others.”</p>
+  </section>
+
+  <section id="register">
+    <h2>Become a Donor</h2>
+    <form>
+      <input type="text" placeholder="Your Name" required><br>
+      <select required>
+        <option value="">Select Blood Group</option>
+        <option>A+</option>
+        <option>A-</option>
+        <option>B+</option>
+        <option>B-</option>
+        <option>O+</option>
+        <option>O-</option>
+        <option>AB+</option>
+        <option>AB-</option>
+      </select><br>
+      <input type="email" placeholder="Your Email (optional)"><br>
+      <button type="submit" class="btn">Submit</button>
+    </form>
+    <p class="quote">“A few minutes of your time can mean a lifetime to someone else.”</p>
+  </section>
+
+  <section id="game" class="game">
+    <h3>🧬 What’s Your Blood Type Personality?</h3>
+    <p>Select your blood type and find out what it says about your spirit!</p>
+    <select id="bloodType">
+      <option value="">Select</option>
+      <option value="A">A</option>
+      <option value="B">B</option>
+      <option value="O">O</option>
+      <option value="AB">AB</option>
+    </select>
+    <button class="btn" onclick="showPersonality()">Show Personality</button>
+    <p id="result"></p>
+  </section>
+
+  <footer>
+    <p>© 2025 Blood Donation Initiative 💞 | “The gift of life is the most beautiful song you’ll ever sing.”</p>
+  </footer>
+
+  <script>
+    function showPersonality() {
+      const type = document.getElementById('bloodType').value;
+      const result = document.getElementById('result');
+      const personalities = {
+        A: "💖 Type A – Calm, caring, and dependable. You’re the heartbeat of compassion.",
+        B: "🌟 Type B – Creative, bold, and full of life. You bring joy wherever you go.",
+        O: "🔥 Type O – Strong, confident, and generous. A natural leader with a golden heart.",
+        AB: "🌈 Type AB – Rare, balanced, and kind. You shine with empathy and grace."
+      };
+      result.textContent = personalities[type] || "Please select your blood type!";
+    }
+  </script>
+</body>
+</html>
